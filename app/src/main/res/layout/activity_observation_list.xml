@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F1F5F9">
+
+    <!-- HEADER -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:background="#00695C">
+
+        <Button
+            android:id="@+id/btnBackObs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:backgroundTint="@android:color/transparent"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:id="@+id/txtHikeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/btnBackObs"
+            android:layout_alignTop="@id/btnBackObs"
+            android:layout_marginStart="12dp"
+            android:text="Observations"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@android:color/white" />
+    </RelativeLayout>
+
+    <!-- LIST -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerObs"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp" />
+
+    <!-- ADD BUTTON -->
+    <Button
+        android:id="@+id/btnAddObs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add observation"
+        android:layout_margin="12dp"
+        android:backgroundTint="#00695C"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
